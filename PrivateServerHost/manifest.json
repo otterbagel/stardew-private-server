@@ -1,0 +1,10 @@
+{
+  "Name": "Private Server (Host)",
+  "Author": "Bagel",
+  "Version": "1.0.0",
+  "Description": "The host half of the Private Server mod, meant to be installed only by the host of a multiplayer farm. Will automatically kick clients who do not share the private key.",
+  "UniqueID": "bagel.sv.privateserver.host",
+  "EntryDll": "PrivateServerHost.dll",
+  "MinimumApiVersion": "4.0.0",
+  "UpdateKeys": []
+}

@@ -1,0 +1,10 @@
+{
+  "Name": "Private Server (Client)",
+  "Author": "Bagel",
+  "Version": "1.0.0",
+  "Description": "The client half of the Private Server mod, meant to be installed by anyone who wants to connect to a private server to provide authorization info.",
+  "UniqueID": "bagel.sv.privateserver.client",
+  "EntryDll": "PrivateServerClient.dll",
+  "MinimumApiVersion": "4.0.0",
+  "UpdateKeys": []
+}
